@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HoyoShop — Кристаллы</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">
+	    <a href="main.html">
+            <img src="img/icons.svg" alt="Logo">
+	    </a>
+        </div>
+        <nav class="menu">
+            <a href="main.html#catalog">Каталог</a>
+            <a href="main.html#features">Преимущества</a>
+            <a href="main.html#order">Оформление</a>
+            <a href="main.html#contacts">Контакты</a>
+        </nav>
+    </header>
+
+    <main class="catalog-container">
+        
+        <div class="tabs">
+            <a href="crystal.html" class="tab-btn active">Кристаллы</a>
+            <a href="b-chip.html" class="tab-btn">B-chips</a>
+            <a href="battlepass.html" class="tab-btn">Batle pass</a>
+        </div>
+
+        <div class="showcase">
+            <div class="products-grid">
+                <div class="product-card" data-product-id="crystal-1" data-price="120">
+                    <span class="card-badge">мини набор</span>
+                    <img src="img/10_Crystal.png" alt="Кристаллы" class="card-thumb">
+                    <span class="card-price">120 руб.</span>
+                    <div class="quantity-control" aria-label="Количество товара">
+                        <button type="button" data-quantity-change="-1" aria-label="Уменьшить количество">−</button>
+                        <output class="quantity-value" aria-live="polite">0</output>
+                        <button type="button" data-quantity-change="1" aria-label="Увеличить количество">+</button>
+                    </div>
+                </div>
+                <div class="product-card" data-product-id="crystal-2" data-price="200">
+                    <span class="card-badge">мини набор +</span>
+                    <img src="img/100_Crystals.png" alt="Кристаллы" class="card-thumb">
+                    <span class="card-price">200 руб.</span>
+                    <div class="quantity-control" aria-label="Количество товара">
+                        <button type="button" data-quantity-change="-1" aria-label="Уменьшить количество">−</button>
+                        <output class="quantity-value" aria-live="polite">0</output>
+                        <button type="button" data-quantity-change="1" aria-label="Увеличить количество">+</button>
+                    </div>
+                </div>
+                <div class="product-card" data-product-id="crystal-3" data-price="300">
+                    <span class="card-badge">Cредний пак</span>
+                    <img src="img/3300_Crystals.png" alt="Кристаллы" class="card-thumb">
+                    <span class="card-price">300 руб.</span>
+                    <div class="quantity-control" aria-label="Количество товара">
+                        <button type="button" data-quantity-change="-1" aria-label="Уменьшить количество">−</button>
+                        <output class="quantity-value" aria-live="polite">0</output>
+                        <button type="button" data-quantity-change="1" aria-label="Увеличить количество">+</button>
+                    </div>
+                </div>
+                <div class="product-card" data-product-id="crystal-4" data-price="350">
+                    <span class="card-badge">Средний пак +</span>
+                    <img src="img/188_Crystals.png" alt="Кристаллы" class="card-thumb">
+                    <span class="card-price">350 руб.</span>
+                    <div class="quantity-control" aria-label="Количество товара">
+                        <button type="button" data-quantity-change="-1" aria-label="Уменьшить количество">−</button>
+                        <output class="quantity-value" aria-live="polite">0</output>
+                        <button type="button" data-quantity-change="1" aria-label="Увеличить количество">+</button>
+                    </div>
+                </div>
+                <div class="product-card" data-product-id="crystal-5" data-price="500">
+                    <span class="card-badge">Большой пак</span>
+                    <img src="img/660_Crystals.png" alt="Кристаллы" class="card-thumb">
+                    <span class="card-price">500 руб.</span>
+                    <div class="quantity-control" aria-label="Количество товара">
+                        <button type="button" data-quantity-change="-1" aria-label="Уменьшить количество">−</button>
+                        <output class="quantity-value" aria-live="polite">0</output>
+                        <button type="button" data-quantity-change="1" aria-label="Увеличить количество">+</button>
+                    </div>
+                </div>
+                <div class="product-card" data-product-id="crystal-6" data-price="1000">
+                    <span class="card-badge">Огромный пак</span>
+                    <img src="img/1320_Crystals.png" alt="Кристаллы" class="card-thumb">
+                    <span class="card-price">1000 руб.</span>
+                    <div class="quantity-control" aria-label="Количество товара">
+                        <button type="button" data-quantity-change="-1" aria-label="Уменьшить количество">−</button>
+                        <output class="quantity-value" aria-live="polite">0</output>
+                        <button type="button" data-quantity-change="1" aria-label="Увеличить количество">+</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div class="bottom-action-bar">
+        <a href="main.html#catalog" class="btn-cancel">
+            <span class="icon-trash">🗑</span> ОТМЕНИТЬ ПОКУПКУ
+        </a>
+        
+        <div class="total-price-block">
+            <span class="total-sum">0</span>
+            <span class="total-currency">руб.</span>
+        </div>
+
+        <a href="main.html#order" class="btn-next">
+            Перейти к оформлению заказа <span class="icon-check">✓</span>
+        </a>
+    </div>
+
+    <script src="cart.js"></script>
+</body>
+</html>

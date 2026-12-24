@@ -1,0 +1,374 @@
+/* Основные настройки */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #a3b8f0; 
+    color: #333;
+}
+
+header {
+    background: #000;
+    color: white;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header img{
+   width: 50%;       
+    height: 50%;    
+    display: block;
+}
+
+.menu {
+    display: flex;
+    flex-grow: 1;           
+    justify-content: space-around; /* Одинаковое расстояние между ссылками */
+}
+
+.menu a {
+    color: #ffff;            /* Белый текст */
+    text-decoration: none;
+    font-size: 18px;
+    font-family: sans-serif;
+    transition: opacity 0.3s;
+}
+
+.menu a:hover {
+    opacity: 0.7;           /* Эффект при наведении */
+}
+
+/* Карточки товаров */
+.catalog {
+    padding: 50px 5%;
+    text-align: center;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 15px;
+    padding: 20px;
+
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Стили формы */
+.order-section {
+    padding: 50px 5%;
+    display: flex;
+    justify-content: center;
+}
+
+.order-card {
+    background: #000;
+    color: #fff;
+    padding: 30px;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 400px;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0 20px;
+    border-radius: 8px;
+    border: none;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 15px;
+    background: #fff;
+    color: #000;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Подвал */
+.footer {
+    background: #000;
+    color: #777;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+.card img {
+    width: 100%;       /* Растягивает картинку на всю ширину карточки */
+    height: 200px;     /* Задайте фиксированную высоту для симметрии */
+    border-radius: 10px;
+    object-fit: cover; /* Картинка впишется в блок без искажений */
+    background: transparent; /* Убирает возможный фоновый цвет самого тега */
+    display: block;
+    margin: 0 auto;
+}
+
+
+
+.card button {
+    width: 100%;      
+    height: 50px;
+    border-radius: 10px;
+    background: #a3b8f0;
+    color: #ffff
+}
+
+.card button:hover {
+    background: #ffff;
+    color: #000000;
+}
+
+.features {
+   color: #ffff
+    padding: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+/* Глобальные настройки под твой фон */
+body {
+    margin: 0;
+    padding-bottom: 120px; /* Отступ снизу, чтобы нижняя панель не перекрывала контент */
+    font-family: 'Segoe UI', Helvetica, sans-serif;
+    background-color: #8fa7e8; /* Нежно-голубой текстурный фон из Figma */
+    color: #fff;
+}
+
+/* Контейнер каталога */
+.catalog-container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* Вкладки (Табы) */
+.tabs {
+    display: flex;
+    gap: 5px;
+}
+
+.tab-btn {
+    background-color: #2c354a; /* Темно-серый с синевой оттенок */
+    color: #b0b9d0;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 12px 12px 0 0; /* Скругление только сверху */
+    font-size: 14px;
+    font-weight: 500;
+    transition: background 0.2s;
+}
+
+
+.tab-btn.active {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+/* Черная витрина товаров */
+.showcase {
+    background-color: #000000;
+    border-radius: 0 16px 16px 16px; /* Закругляем углы кроме верхнего левого */
+    padding: 30px;
+    min-height: 450px;
+}
+
+/* Сетка карточек 4 в ряд */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+/* Стилизация самой карточки товара */
+.product-card {
+    background-color: #000000;
+    border: 1px solid #333946; /* Тонкая рамка */
+    border-radius: 12px;
+    padding: 15px;
+    position: relative; /* Чтобы позиционировать текст внутри */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    aspect-ratio: 1 / 1; /* Делает карточки идеально квадратными */
+    cursor: pointer;
+    transition: border-color 0.2s, transform 0.1s;
+}
+
+.product-card:hover {
+    border-color: #5d71a7;
+    transform: scale(1.02);
+}
+
+/* Текст "мини пак" в левом верхнем углу */
+.card-badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    font-size: 11px;
+    color: #8a94a6;
+}
+
+/* Изображение внутри карточки */
+.card-thumb {
+    width: 65%;
+    height: auto;
+    object-fit: contain;
+    margin: 10px 0;
+}
+
+/* Цена в правом нижнем углу */
+.card-price {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    font-size: 12px;
+    color: #ffffff;
+}
+
+.quantity-control {
+    position: absolute;
+    bottom: 8px;
+    left: 8px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    z-index: 1;
+}
+
+.buy-button {
+    position: absolute;
+    bottom: 8px;
+    left: 8px;
+    z-index: 1;
+    padding: 6px 10px;
+    border: 1px solid #5d71a7;
+    border-radius: 6px;
+    background: #2c354a;
+    color: #fff;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.buy-button:hover {
+    background: #5d71a7;
+}
+
+.quantity-control[hidden],
+.buy-button[hidden] {
+    display: none;
+}
+
+.quantity-control button {
+    width: 28px;
+    height: 28px;
+    padding: 0;
+    border: 1px solid #5d71a7;
+    border-radius: 6px;
+    background: #2c354a;
+    color: #fff;
+    font-size: 18px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.quantity-control button:hover {
+    background: #5d71a7;
+}
+
+.quantity-value {
+    min-width: 18px;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* --- ЧЕРНАЯ НИЖНЯЯ ПАНЕЛЬ --- */
+.bottom-action-bar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #000000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    box-sizing: border-box;
+    z-index: 1000;
+}
+
+/* Кнопка отмены */
+.btn-cancel {
+    border: 1px solid #ffffff;
+    background: transparent;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Блок цены */
+.total-price-block {
+    text-align: center;
+}
+
+.total-sum {
+    font-size: 32px;
+    font-weight: bold;
+    display: block;
+    line-height: 1;
+}
+
+.total-currency {
+    font-size: 14px;
+    color: #8a94a6;
+}
+
+/* Кнопка перехода в корзину */
+.btn-next {
+    background-color: #ffffff;
+    color: #000000;
+    text-decoration: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.icon-check {
+    border: 2px solid #000;
+    border-radius: 50%;
+    width: 18px;
+    height: 18px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+}
+.game {
+	height: auto;
+	width: auto;
+	padding: 20px;
+    	transition: transform 0.3s;
+}
