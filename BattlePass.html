@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HoyoShop — Batle pass</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">
+	    <a href="main.html">
+            <img src="img/icons.svg" alt="Logo">
+	    </a>
+        </div>
+        <nav class="menu">
+            <a href="main.html#catalog">Каталог</a>
+            <a href="main.html#features">Преимущества</a>
+            <a href="main.html#order">Оформление</a>
+            <a href="main.html#contacts">Контакты</a>
+        </nav>
+    </header>
+
+    <main class="catalog-container">
+        
+        <div class="tabs">
+            <a href="crystal.html" class="tab-btn">Кристаллы</a>
+            <a href="B-chip.html" class="tab-btn">B-chips</a>
+            <a href="battlepass.html" class="tab-btn active">Batle pass</a>
+        </div>
+
+        <div class="showcase">
+            <div class="products-grid">
+                <div class="product-card" data-product-id="battle-pass-1" data-price="540">
+                    <span class="card-badge">Премиальный набор</span>
+                    <img src="img/BP_icon.png" alt="Battle Pass" class="card-thumb">
+                    <span class="card-price">540 руб.</span>
+                    <div class="quantity-control" aria-label="Количество товара">
+                        <button type="button" data-quantity-change="-1" aria-label="Уменьшить количество">−</button>
+                        <output class="quantity-value" aria-live="polite">0</output>
+                        <button type="button" data-quantity-change="1" aria-label="Увеличить количество">+</button>
+                    </div>
+                </div>
+                <div class="product-card" data-product-id="battle-pass-3" data-price="720">
+                    <span class="card-badge">Королевский набор</span>
+                    <img src="img/Bravo_Points.png" alt="Battle Pass" class="card-thumb">
+                    <span class="card-price">720 руб.</span>
+                    <div class="quantity-control" aria-label="Количество товара">
+                        <button type="button" data-quantity-change="-1" aria-label="Уменьшить количество">−</button>
+                        <output class="quantity-value" aria-live="polite">0</output>
+                        <button type="button" data-quantity-change="1" aria-label="Увеличить количество">+</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div class="bottom-action-bar">
+        <a href="main.html#catalog" class="btn-cancel">
+            <span class="icon-trash">🗑</span> ОТМЕНИТЬ ПОКУПКУ
+        </a>
+        
+        <div class="total-price-block">
+            <span class="total-sum">0</span>
+            <span class="total-currency">руб.</span>
+        </div>
+
+        <a href="main.html#order" class="btn-next">
+            Перейти к оформлению заказа <span class="icon-check">✓</span>
+        </a>
+    </div>
+
+    <script src="cart.js"></script>
+</body>
+</html>

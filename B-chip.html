@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HoyoShop — B-chips</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">
+	    <a href="main.html">
+            <img src="img/icons.svg" alt="Logo">
+        </div>
+        <nav class="menu">
+            <a href="main.html#catalog">Каталог</a>
+            <a href="main.html#features">Преимущества</a>
+            <a href="main.html#order">Оформление</a>
+            <a href="main.html#contacts">Контакты</a>
+        </nav>
+    </header>
+
+    <main class="catalog-container">
+        
+        <div class="tabs">
+            <a href="crystal.html" class="tab-btn">Кристаллы</a>
+            <a href="b-chips.html" class="tab-btn active">B-chips</a>
+            <a href="battlepass.html" class="tab-btn">Batle pass</a>
+        </div>
+
+        <div class="showcase">
+            <div class="products-grid">
+                <div class="product-card" data-product-id="b-chip-1" data-price="90">
+                    <span class="card-badge">60 B-chips</span>
+                    <img src="img/B-Chip1.png" alt="B-chips" class="card-thumb">
+                    <span class="card-price">90 руб.</span>
+                    <div class="quantity-control" aria-label="Количество товара">
+                        <button type="button" data-quantity-change="-1" aria-label="Уменьшить количество">−</button>
+                        <output class="quantity-value" aria-live="polite">0</output>
+                        <button type="button" data-quantity-change="1" aria-label="Увеличить количество">+</button>
+                    </div>
+                </div>
+                <div class="product-card" data-product-id="b-chip-2" data-price="150">
+                    <span class="card-badge">300 B-chips</span>
+                    <img src="img/B-Chip1.png" alt="B-chips" class="card-thumb">
+                    <span class="card-price">150 руб.</span>
+                    <div class="quantity-control" aria-label="Количество товара">
+                        <button type="button" data-quantity-change="-1" aria-label="Уменьшить количество">−</button>
+                        <output class="quantity-value" aria-live="polite">0</output>
+                        <button type="button" data-quantity-change="1" aria-label="Увеличить количество">+</button>
+                    </div>
+                </div>
+                <div class="product-card" data-product-id="b-chip-3" data-price="300">
+                    <span class="card-badge">600 B-chips</span>
+                    <img src="img/B-Chip1.png" alt="B-chips" class="card-thumb">
+                    <span class="card-price">300 руб.</span>
+                    <div class="quantity-control" aria-label="Количество товара">
+                        <button type="button" data-quantity-change="-1" aria-label="Уменьшить количество">−</button>
+                        <output class="quantity-value" aria-live="polite">0</output>
+                        <button type="button" data-quantity-change="1" aria-label="Увеличить количество">+</button>
+                    </div>
+                </div>
+                <div class="product-card" data-product-id="b-chip-4" data-price="600">
+                    <span class="card-badge">1200 B-chips</span>
+                    <img src="img/B-Chip1.png" alt="B-chips" class="card-thumb">
+                    <span class="card-price">600 руб.</span>
+                    <div class="quantity-control" aria-label="Количество товара">
+                        <button type="button" data-quantity-change="-1" aria-label="Уменьшить количество">−</button>
+                        <output class="quantity-value" aria-live="polite">0</output>
+                        <button type="button" data-quantity-change="1" aria-label="Увеличить количество">+</button>
+                    </div>
+                </div>
+                <div class="product-card" data-product-id="b-chip-5" data-price="1000">
+                    <span class="card-badge">2000 B-chips</span>
+                    <img src="img/B-Chip1.png" alt="B-chips" class="card-thumb">
+                    <span class="card-price">1000 руб.</span>
+                    <div class="quantity-control" aria-label="Количество товара">
+                        <button type="button" data-quantity-change="-1" aria-label="Уменьшить количество">−</button>
+                        <output class="quantity-value" aria-live="polite">0</output>
+                        <button type="button" data-quantity-change="1" aria-label="Увеличить количество">+</button>
+                    </div>
+                </div>
+                <div class="product-card" data-product-id="b-chip-6" data-price="1200">
+                    <span class="card-badge">1500 B-chips</span>
+                    <img src="img/B-Chip1.png" alt="B-chips" class="card-thumb">
+                    <span class="card-price">1200 руб.</span>
+                    <div class="quantity-control" aria-label="Количество товара">
+                        <button type="button" data-quantity-change="-1" aria-label="Уменьшить количество">−</button>
+                        <output class="quantity-value" aria-live="polite">0</output>
+                        <button type="button" data-quantity-change="1" aria-label="Увеличить количество">+</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div class="bottom-action-bar">
+        <a href="main.html#catalog" class="btn-cancel">
+            <span class="icon-trash">🗑</span> ОТМЕНИТЬ ПОКУПКУ
+        </a>
+        
+        <div class="total-price-block">
+            <span class="total-sum">0</span>
+            <span class="total-currency">руб.</span>
+        </div>
+
+        <a href="main.html#order" class="btn-next">
+            Перейти к оформлению заказа <span class="icon-check">✓</span>
+        </a>
+    </div>
+
+    <script src="cart.js"></script>
+</body>
+</html>
